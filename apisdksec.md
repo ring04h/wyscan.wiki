@@ -58,7 +58,7 @@ https://develop.aliyun.com/api
 阿里云的SDK，用户指定对应的AccessKey + Secret，就能完成资源的访问管理控制。
 ```
 access_key_id = 'BMBRiCF5HHgyvlS2';
-access_key_secret = 'qb1SwCVfNGlmO9QFHjbEbR46EeS6tl'
+access_key_secret = 'qb1SwCVfNGlmO9QF*******46EeS6tl'
 ```
 
 ### 亚马逊AWS
