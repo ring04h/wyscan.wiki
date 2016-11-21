@@ -80,6 +80,7 @@ Azure有三种方式，获取计算资源的访问控制权限。
 https://azure.microsoft.com/downloads/
 
 一、使用浏览器为随机的Code赋予访问控制权限
+---------------------
 ```
 # azure login
 info:  Executing command login
@@ -88,6 +89,7 @@ info:  To sign in, use a web browser to open the page https://aka.ms/devicelogin
 ![Alt text](https://raw.githubusercontent.com/ring04h/wyscan/master/1479714289616.png)
 
 二、使用企业应用程序的AccessKey，进行资源的访问与控制
+---------------------
 ```bash
 # azure account show
 info:    Executing command account show
@@ -112,6 +114,7 @@ credentials = ServicePrincipalCredentials(
 ```
 
 三、使用业务产品自身的KEY，对资源进行访问
+---------------------
 ```
 # Azure的文件存储服务，为每个实例，在单独的产品里面分配访问秘钥
 net use [drive letter] \\openskynet.file.core.windows.net\skynet /u:openskynet [storage account access key]
