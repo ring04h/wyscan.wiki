@@ -48,7 +48,6 @@
      
 # SDK 调用分析
 ### 阿里云
----------------------
 https://develop.aliyun.com/api
 
 阿里云的SDK，用户指定对应的AccessKey + Secret，就能完成资源的访问管理控制。
@@ -58,7 +57,6 @@ access_key_secret = 'qb1SwCVfNGlmO9QFHjbEbR46EeS6tl'
 ```
 
 ### 亚马逊AWS
----------------------
 https://aws.amazon.com/cn/tools/
 
 亚马逊的AWS SDK，指定对应的AccessKey + Secret，就能完成资源的访问管理控制。
@@ -71,7 +69,6 @@ aws_secret_access_key = YOUR_SECRET_KEY
 ```
 
 ### 微软Azure
----------------------
 Azure有三种方式，获取计算资源的访问控制权限。
 
 - 浏览器为随机Code赋予权限 
