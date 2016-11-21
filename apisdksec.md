@@ -40,6 +40,7 @@
 通过AD产品添加的用户只有被明确了授予权限，才能访问管理资源。   
    
 用户可以注册多个企业应用程序，会自动生成ClientID和AccessKey，默认开启 Live SDK 支持，默认没有任何权限，需要手动赋予。   
+   
 https://apps.dev.microsoft.com/#/appList   
    
 ![Alt text](https://raw.githubusercontent.com/ring04h/wyscan/master/1479713557145.png)   
