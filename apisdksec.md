@@ -11,7 +11,7 @@
 > 提供Access Key ID和Access Key Secret访问管理计算资源，默认拥有所有权限。   
 > https://ak-console.aliyun.com 
 > 
-> RAM允许用户在一个云账号下创建多个用户身份，并为用户自动生成AccessKey。
+> RAM允许用户在一个云账号下创建多个用户身份，并为用户自动生成AccessKey。   
 > RAM创建的用户和AccessKey默认没有任何权限，需要用户依据策略，手动为实例分配访问控制权限。
 > https://ram.console.aliyun.com/
 
