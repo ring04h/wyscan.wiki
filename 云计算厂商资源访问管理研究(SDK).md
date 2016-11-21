@@ -37,14 +37,14 @@
 > 
 > 通过AD产品添加的用户只有被明确了授予权限，才能访问管理资源。
 > 
-> 用户可以注册多个企业应用程序，会自动生成ClientID和AccessKey，默认开启 Live SDK 支持，默认没有任何权限，需要手动赋予。
+> 用户可以注册多个企业应用程序，会自动生成ClientID和AccessKey，默认开启 Live SDK 支持，默认没有任何权限，需要手动赋予。   
 > https://apps.dev.microsoft.com/#/appList
 > 
-> ![Alt text](./1479713557145.png)
+> ![Alt text](https://raw.githubusercontent.com/ring04h/wyscan/master/1479713466747.png)
 > 
 > 产品业务自身生成对应的访问密钥AceessKey，可以管理访问对应的产品。
 > 
-> ![Alt text](./1479713466747.png)
+> ![Alt text](https://raw.githubusercontent.com/ring04h/wyscan/master/1479713466747.png)
      
 # SDK 调用分析
 ### 阿里云
@@ -76,8 +76,8 @@ Azure有三种方式，获取计算资源的访问控制权限。
 - 使用企业应用程序的AccessKey
 - 使用业务自身的访问密钥AceessKey
 
-微软Azure的SDK调用设计相对复杂，需要先获得用户的tenantID，企业应用程序的ClientID，再指定系统生成的AccessKEY。
-
+微软Azure的SDK调用设计相对复杂，需要先获得用户的tenantID，企业应用程序的ClientID，再指定系统生成的AccessKEY。   
+   
 https://azure.microsoft.com/downloads/
 
 一、使用浏览器为随机的Code赋予访问控制权限
@@ -86,7 +86,7 @@ https://azure.microsoft.com/downloads/
 info:  Executing command login
 info:  To sign in, use a web browser to open the page https://aka.ms/devicelogin. Enter the code GSZELAD8A to authenticate.
 ```
-![Alt text](./1479714289616.png)
+![Alt text](https://raw.githubusercontent.com/ring04h/wyscan/master/1479714289616.png)
 
 二、使用企业应用程序的AccessKey，进行资源的访问与控制
 ```bash
