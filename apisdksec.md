@@ -5,7 +5,7 @@
 以下测试过程将以阿里云的**RAM**、亚马孙AWS的**AIM**、微软Azure的**AAD**做横向实现比较。
 
 **RAM (Resource Access Management)**
-
+***
 阿里云为客户提供的用户身份管理与访问控制服务。使用RAM，可以创建、管理用户账号，可以控制这些用户账号对名下资源具有的访问操作权限。
 
 > 提供Access Key ID和Access Key Secret访问管理计算资源，默认拥有所有权限。
