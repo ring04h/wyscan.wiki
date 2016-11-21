@@ -32,6 +32,7 @@
 - 产品自身提供了另外一套访问控制机制，可生成对应的访问KEY。
 
 > 浏览器赋权的随机Code，对所有计算资源具有完全访问控制权限。   
+>     
 > ![Alt text](https://raw.githubusercontent.com/ring04h/wyscan/master/1479714289616.png)
 >    
 > **AAD产品：**
