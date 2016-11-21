@@ -16,7 +16,7 @@
 > https://ram.console.aliyun.com/
 
 **AIM(Identity and Access Management)**
-
+---------------------
 (IAM) 使用户能够安全地控制用户对 Amazon AWS 服务和资源的访问权限。可以使用 IAM 创建和管理 AWS用户和群组，并使用各种权限来允许或拒绝他们对 AWS 资源的访问。 
   
 > AIM允许用户在一个账号下创建多个用户身份，并为用户自动生成AccessKey。
@@ -24,7 +24,7 @@
 > https://console.aws.amazon.com/iam/home
 
 **AAD(Azure Active Directory)**
-
+---------------------
 微软Azure为用户提供三种方式来实现计算资源的访问控制。
 - 客户端生成一个随机Code(G32KRY***)
 用户浏览器访问 https://aka.ms/devicelogin , 用云账号为该随机CODE赋予权限。
@@ -48,6 +48,7 @@
      
 # SDK 调用分析
 ### 阿里云
+---------------------
 https://develop.aliyun.com/api
 
 阿里云的SDK，用户指定对应的AccessKey + Secret，就能完成资源的访问管理控制。
@@ -57,6 +58,7 @@ access_key_secret = 'qb1SwCVfNGlmO9QFHjbEbR46EeS6tl'
 ```
 
 ### 亚马逊AWS
+---------------------
 https://aws.amazon.com/cn/tools/
 
 亚马逊的AWS SDK，指定对应的AccessKey + Secret，就能完成资源的访问管理控制。
@@ -69,7 +71,7 @@ aws_secret_access_key = YOUR_SECRET_KEY
 ```
 
 ### 微软Azure
-
+---------------------
 Azure有三种方式，获取计算资源的访问控制权限。
 
 - 浏览器为随机Code赋予权限 
