@@ -42,7 +42,7 @@
 用户可以注册多个企业应用程序，会自动生成ClientID和AccessKey，默认开启 Live SDK 支持，默认没有任何权限，需要手动赋予。   
 https://apps.dev.microsoft.com/#/appList   
    
-![Alt text](https://raw.githubusercontent.com/ring04h/wyscan/master/1479713466747.png)   
+![Alt text](https://raw.githubusercontent.com/ring04h/wyscan/master/1479713557145.png)   
    
 
 ### 三、产品自身提供了另外一套访问控制机制，可生成对应的访问KEY。   
