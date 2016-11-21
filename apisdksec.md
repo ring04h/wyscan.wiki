@@ -8,7 +8,7 @@
 ---------------------
 阿里云为客户提供的用户身份管理与访问控制服务。使用RAM，可以创建、管理用户账号，可以控制这些用户账号对名下资源具有的访问操作权限。
 
-> 提供Access Key ID和Access Key Secret访问管理计算资源，默认拥有所有权限。
+> 提供Access Key ID和Access Key Secret访问管理计算资源，默认拥有所有权限。   
 > https://ak-console.aliyun.com 
 > 
 > RAM允许用户在一个云账号下创建多个用户身份，并为用户自动生成AccessKey。
@@ -32,6 +32,7 @@
 - 产品自身提供了另外一套访问控制机制，可生成对应的访问KEY。
 
 > 浏览器赋权的随机Code，对所有计算资源具有完全访问控制权限。   
+> ![Alt text](https://raw.githubusercontent.com/ring04h/wyscan/master/1479714289616.png)
 >    
 > **AAD产品：**
 > 
@@ -85,7 +86,6 @@ https://azure.microsoft.com/downloads/
 info:  Executing command login
 info:  To sign in, use a web browser to open the page https://aka.ms/devicelogin. Enter the code GSZELAD8A to authenticate.
 ```
-![Alt text](https://raw.githubusercontent.com/ring04h/wyscan/master/1479714289616.png)
 
 二、使用企业应用程序的AccessKey，进行资源的访问与控制
 ```bash
