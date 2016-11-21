@@ -26,8 +26,8 @@
 **AAD(Azure Active Directory)**
 ---------------------
 微软Azure为用户提供三种方式来实现计算资源的访问控制。
-- 客户端生成一个随机Code(G32KRY***)
-用户浏览器访问 https://aka.ms/devicelogin , 用云账号为该随机CODE赋予权限。   
+客户端生成一个随机Code(G32KRY***)用户浏览器访问 https://aka.ms/devicelogin , 用云账号为该随机CODE赋予权限。   
+---------------------
    
 浏览器赋权的随机Code，对所有计算资源具有完全访问控制权限。   
        
