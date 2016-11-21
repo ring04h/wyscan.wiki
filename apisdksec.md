@@ -27,13 +27,13 @@
 ---------------------
 微软Azure为用户提供三种方式来实现计算资源的访问控制。   
    
-#### 客户端生成一个随机Code(G32KRY***)用户浏览器访问 https://aka.ms/devicelogin , 用云账号为该随机CODE赋予权限。   
+### 客户端生成一个随机Code(G32KRY***)用户浏览器访问 https://aka.ms/devicelogin , 用云账号为该随机CODE赋予权限。   
    
 浏览器赋权的随机Code，对所有计算资源具有完全访问控制权限。   
        
 ![Alt text](https://raw.githubusercontent.com/ring04h/wyscan/master/1479714289616.png)
 
-#### 使用Azure AD域控制器服务产品，管理租户中的用户、组、应用程序和对组织资源的访问。   
+### 使用Azure AD域控制器服务产品，管理租户中的用户、组、应用程序和对组织资源的访问。   
        
 **AAD产品：**
     
@@ -45,7 +45,7 @@ https://apps.dev.microsoft.com/#/appList
 ![Alt text](https://raw.githubusercontent.com/ring04h/wyscan/master/1479713466747.png)   
    
 
-#### 产品自身提供了另外一套访问控制机制，可生成对应的访问KEY。   
+### 产品自身提供了另外一套访问控制机制，可生成对应的访问KEY。   
    
 产品业务自身生成对应的访问密钥AceessKey，可以管理访问对应的产品。   
    
